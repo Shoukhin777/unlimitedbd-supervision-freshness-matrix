@@ -1,0 +1,11 @@
+# Supervision Freshness Matrix
+
+> Summarize independent subsystem snapshots into stale, unhealthy, unknown and healthy states under explicit freshness policies.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Fresh data is not necessarily accurate. Uses caller-supplied monotonic-compatible UTC epoch seconds; does not probe systems.

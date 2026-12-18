@@ -1,0 +1,147 @@
+[
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {
+        "a": {
+          "checked": 95,
+          "healthy": true
+        }
+      }
+    },
+    {
+      "ready": true,
+      "states": {
+        "a": "healthy"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {
+        "a": {
+          "checked": 90,
+          "healthy": true
+        }
+      }
+    },
+    {
+      "ready": false,
+      "states": {
+        "a": "stale"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {}
+    },
+    {
+      "ready": false,
+      "states": {
+        "a": "missing"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {
+        "a": {
+          "checked": 131,
+          "healthy": true
+        }
+      }
+    },
+    {
+      "states": {
+        "a": "future"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10,
+        "b": 20
+      },
+      "snapshots": {
+        "a": {
+          "checked": 100,
+          "healthy": false
+        },
+        "b": {
+          "checked": 100,
+          "healthy": null
+        }
+      }
+    },
+    {
+      "states": {
+        "a": "unhealthy",
+        "b": "unknown"
+      },
+      "attention": [
+        "a",
+        "b"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 0
+      },
+      "snapshots": {}
+    },
+    null
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {
+        "a": {
+          "checked": 100,
+          "healthy": 1
+        }
+      }
+    },
+    null
+  ],
+  [
+    {
+      "now": 100,
+      "policies": {
+        "a": 10
+      },
+      "snapshots": {
+        "a": {
+          "checked": 130,
+          "healthy": true
+        }
+      }
+    },
+    {
+      "ready": true
+    }
+  ]
+]

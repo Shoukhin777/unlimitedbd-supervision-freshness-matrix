@@ -1,0 +1,12 @@
+{
+  "now": 100,
+  "policies": {
+    "a": 10
+  },
+  "snapshots": {
+    "a": {
+      "checked": 95,
+      "healthy": true
+    }
+  }
+}
